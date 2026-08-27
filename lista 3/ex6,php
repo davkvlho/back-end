@@ -1,0 +1,12 @@
+<?php
+
+$senha = "dc190510";
+$confirmar_senha = "dc190510";
+
+if($senha != $confirmar_senha){
+    echo "Senhas não batem!";
+}
+else{
+    echo "Acesso liberado";
+}
+?>
