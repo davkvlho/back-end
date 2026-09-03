@@ -1,0 +1,23 @@
+<?php
+echo '<h1 style="color: #ffef8a;">VINHO</h1><br>';
+echo '<h1 style="color: red;">VEMELHO</h1><br>';
+echo '<h1 style="color: coral;">CORAL</h1><br>';
+echo '<h1 style="color: orange;">LARANJA</h1><br>';
+echo '<h1 style="color: yellow;">AMARELO</h1><br>';
+echo '<h1 style="color: lime;">VERDE CLARO</h1><br>';
+echo '<h1 style="color: green;">VERDE</h1><br>';
+echo '<h1 style="color: teal;">TURQUESA</h1><br>';
+echo '<h1 style="color: aqua;">VERDE AGUA</h1><br>';
+echo '<h1 style="color: blue;">AZUL </h1><br>';
+echo '<h1 style="color: navy;">AZUL ESCURO</h1><br>';
+echo '<h1 style="color: indigo;">INDIGO</h1><br>';
+echo '<h1 style="color: purple;">ROXO</h1><br>';
+echo '<h1 style="color: violet;">VIOLETA</h1><br>';
+echo '<h1 style="color: pink;">ROSA</h1><br>';
+echo '<h1 style="color: ivory;">MARFIM</h1><br>';
+echo '<h1 style="color: beige;">BEGE</h1><br>';
+echo '<h1 style="color: brown;">MARROM</h1><br>';
+echo '<h1 style="color: black;">PRETO</h1><br>';
+echo '<h1 style="color: gray;">CINZA</h1><br>';
+echo '<h1 style="color: white;">BRANCO</h1><br>';
+echo '<h1 style="color: violet;">VIOLETA</h1><br>';
