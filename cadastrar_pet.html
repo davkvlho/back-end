@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastrar Pet | Pet Shop Bicho Bom</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Pet Shop Bicho Bom</h1>
+        <p class="subtitulo">Cadastro de pacientes e clientes pet 🐾</p>
+
+        <div class="formulario">
+            <h2>Cadastrar Novo Pet</h2>
+            <form action="salvar_pet.php" method="POST" enctype="multipart/form-data">
+                <label for="nome_pet">Nome do Pet:</label>
+                <input type="text" id="nome_pet" name="nome_pet" placeholder="Ex.: Rex" required>
+
+                <label for="foto">Foto do Pet:</label>
+                <input type="file" id="foto" name="foto" accept="image/*" required>
+
+                <label for="especie">Espécie:</label>
+                <select id="especie" name="especie" required>
+                    <option value="">Selecione a espécie</option>
+                    <option value="Cachorro">Cachorro</option>
+                    <option value="Gato">Gato</option>
+                    <option value="Ave">Ave</option>
+                    <option value="Roedor">Roedor</option>
+                    <option value="Outro">Outro</option>
+                </select>
+
+                <label for="raca">Raça:</label>
+                <input type="text" id="raca" name="raca" placeholder="Ex.: Golden Retriever / SRD" required>
+
+                <label for="idade">Idade:</label>
+                <input type="text" id="idade" name="idade" placeholder="Ex.: 2 anos" required>
+
+                <label for="nome_tutor">Nome do Tutor (Dono):</label>
+                <input type="text" id="nome_tutor" name="nome_tutor" placeholder="Ex.: Maria Silva" required>
+
+                <label for="telefone_tutor">Telefone / WhatsApp do Tutor:</label>
+                <input type="text" id="telefone_tutor" name="telefone_tutor" placeholder="Ex.: (14) 99999-8888" required>
+
+                <button type="submit">Cadastrar Pet</button>
+            </form>
+
+            <br>
+            <a href="listar_pets.php">Ver Pets Cadastrados</a> | 
+            <a href="index.php">Voltar ao Painel</a>
+        </div>
+    </div>
+</body>
+</html>

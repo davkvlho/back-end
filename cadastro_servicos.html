@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estoque Fácil | Pet Shop Bicho Bom</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <img src="uploads/logo.png" width="200px">
+        <h1>Pet Shop Bicho Bom</h1>
+        <p class="subtitulo">Sistema de gerenciamento de produtos pet</p>
+
+        <div class="formulario">
+            <h2>Cadastro de Produtos</h2>
+            <form action="cadastro_servicos.php" method="POST" enctype="multipart/form-data">
+                <label for="nome">Nome do produto:</label>
+                <input type="text" id="nome" name="nome" placeholder="Ex.: Ração Premium Cães Adultos 15kg" required>
+
+                <label for="imagem">Imagem do produto:</label>
+                <input type="file" id="imagem" name="imagem" accept="image/*" required>
+
+                <label for="categoria">Categoria:</label>
+                <select id="categoria" name="categoria" required>
+                    <option value="">Selecione uma categoria</option>
+                    <option value="Rações e Petiscos">Rações e Petiscos</option>
+                    <option value="Higiene e Farmácia">Higiene e Farmácia</option>
+                    <option value="Brinquedos">Brinquedos</option>
+                    <option value="Acessórios e Camas">Acessórios e Camas</option>
+    
+                </select>
+
+                <label for="preco">Preço de venda (R$):</label>
+                <input type="number" id="preco" name="preco" min="0.01" step="0.01" placeholder="Ex.: 149.90" required>
+
+                <label for="quantidade">Quantidade em estoque:</label>
+                <input type="number" id="quantidade" name="quantidade" min="0" placeholder="Ex.: 15" required>
+
+                <button type="submit">Cadastrar produto</button>
+            </form>
+
+            <br>
+            <a href="listar.php" class="btn-secundario">Ver Produtos</a>
+        </div>
+
+        <p class="rodape">Pet Shop Bicho Bom © 2026 | Todos os direitos reservados</p>
+    </div>
+</body>
+</html>
